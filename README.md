@@ -12,12 +12,9 @@ I work with Python and Java, and build data pipelines, decision systems and mach
 
 ![Python, Java, JavaScript, C, C++, HTML, CSS, FastAPI, Django, Kafka, Elasticsearch, Redis, Docker, Kubernetes, GitHub Actions, Grafana, scikit-learn and OpenCV](https://skillicons.dev/icons?i=py,java,js,c,cpp,html,css,fastapi,django,kafka,elasticsearch,redis,docker,kubernetes,githubactions,grafana,sklearn,opencv&perline=9)
 
-## GitHub stats
-
-![Jaahanava's GitHub stats](./profile/stats.svg)
-
 ## About me
 
+- 🌱 I contribute to open source, and I plan to do more of it.
 - ⚡ Fun fact: I'm a national player in table tennis, and secured All India Rank 156 in the Technothlon exam conducted by IIT Guwahati.
 - 💬 Ask me about cricket, table tennis, social media, or politics.
 - 😄 Pronouns: He
